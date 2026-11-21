@@ -1,5 +1,7 @@
 # +1 · Escenarios (casos de uso)
 
+**Responsable:** @ericroco
+
 Los escenarios integran las cuatro vistas anteriores.
 
 ```mermaid

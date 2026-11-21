@@ -1,5 +1,7 @@
 # Decisiones arquitectónicas (ADR)
 
+**Responsable:** @ericroco
+
 ## ADR-1 · PWA en lugar de app nativa
 
 - **Contexto:** entrega el lunes, equipo de 3, app solo informativa, sin login.

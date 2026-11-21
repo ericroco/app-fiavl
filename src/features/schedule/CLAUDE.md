@@ -5,10 +5,12 @@ Lee primero el `CLAUDE.md` de la raíz y tu spec: **`specs/02-programa.md`** (re
 ## Tu zona (lo único que puedes editar)
 
 - `src/features/schedule/**`
+- `src/shared/**` (tipos, selectores, validación de datos) y `specs/04-datos.md` — **eres el dueño de la capa de datos**; ver `src/shared/CLAUDE.md`
+- `graph/**` (GraphDB/SPARQL) — ver `graph/CLAUDE.md`
 - `specs/02-programa.md`
 - `src/data/events/ricardo.json` (tus eventos del cronograma)
 
-Todo lo demás es de otra persona. Si necesitas un selector nuevo en `src/shared/selectors.ts` o un cambio en `src/app/`, pídele a Eric que abra un issue; no lo edites tú.
+Todo lo demás es de otra persona. Si necesitas un cambio en `src/app/` (Eric) o en `.github/` (Dacampo), pídelo a su dueño. Los selectores nuevos que necesite tu programa (p. ej. `disciplines`, `eventsByDiscipline`) los agregas tú en `src/shared/selectors.ts`, con tests (spec 04, DAT-05).
 
 ## Estado actual
 

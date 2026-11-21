@@ -1,16 +1,36 @@
 # Cada carpeta tiene un dueño: GitHub le pide revisión automáticamente.
-# El resto (config, CI, shell, contrato de datos) es del dueño del repo.
-*                         @ericroco
+# La última regla que coincide gana. Reparto: 2 specs, 1 módulo, 1 área de calidad y 2 vistas por persona.
+*                                         @ericroco
 
-/src/features/schedule/   @ricardofel
-/specs/02-programa.md     @ricardofel
-/src/data/events/ricardo.json @ricardofel
+# --- Eric: shell de la app, mapa, visión y contexto ---
+/src/app/                                 @ericroco
+/src/features/map/                        @ericroco
+/specs/00-vision.md                       @ericroco
+/specs/01-mapa.md                         @ericroco
+/docs/architecture/README.md              @ericroco
+/docs/architecture/05-escenarios.md       @ericroco
+/docs/architecture/06-decisiones.md       @ericroco
+/src/data/events/eric.json                @ericroco
 
-/src/features/venues/     @Dacampoverde11
-/specs/03-lugares.md      @Dacampoverde11
-/src/data/venues.json     @Dacampoverde11
-/src/data/events/dacampo.json @Dacampoverde11
+# --- Ricardo: programa, capa de datos y GraphDB ---
+/src/features/schedule/                   @ricardofel
+/src/shared/                              @ricardofel
+/graph/                                   @ricardofel
+/specs/02-programa.md                     @ricardofel
+/specs/04-datos.md                        @ricardofel
+/docs/architecture/01-vista-logica.md     @ricardofel
+/docs/architecture/03-vista-procesos.md   @ricardofel
+/src/data/events/ricardo.json             @ricardofel
 
-/src/features/map/        @ericroco
-/src/shared/              @ericroco
-/.github/                 @ericroco
+# --- Dacampo: lugares, CI/E2E y SonarQube ---
+/src/features/venues/                     @Dacampoverde11
+/src/data/venues.json                     @Dacampoverde11
+/src/data/events/dacampo.json             @Dacampoverde11
+/.github/                                 @Dacampoverde11
+/e2e/                                     @Dacampoverde11
+/playwright.config.ts                     @Dacampoverde11
+/sonar-project.properties                 @Dacampoverde11
+/specs/03-lugares.md                      @Dacampoverde11
+/specs/05-calidad-ci.md                   @Dacampoverde11
+/docs/architecture/02-vista-desarrollo.md @Dacampoverde11
+/docs/architecture/04-vista-fisica.md     @Dacampoverde11

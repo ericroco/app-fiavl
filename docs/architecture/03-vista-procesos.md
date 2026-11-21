@@ -1,5 +1,7 @@
 # Vista de procesos
 
+**Responsable:** @ricardofel
+
 Comportamiento en ejecución: arranque, navegación, interacción con el mapa y modo sin conexión.
 
 ## Arranque de la aplicación

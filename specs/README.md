@@ -10,8 +10,18 @@ En este proyecto **la spec va primero**: nadie escribe código de una funcionali
 | [01-mapa.md](01-mapa.md)             | @ericroco       | Mapa de Loja, marcadores, burbujas        |
 | [02-programa.md](02-programa.md)     | @ricardofel     | Programa/cronograma por día y disciplina  |
 | [03-lugares.md](03-lugares.md)       | @Dacampoverde11 | Lugares, detalle, datos de venues         |
-| [04-datos.md](04-datos.md)           | @ericroco       | Contrato de datos compartido y validación |
-| [05-calidad-ci.md](05-calidad-ci.md) | @ericroco       | Calidad, pruebas y pipelines              |
+| [04-datos.md](04-datos.md)           | @ricardofel     | Contrato de datos compartido y validación |
+| [05-calidad-ci.md](05-calidad-ci.md) | @Dacampoverde11 | Calidad, pruebas y pipelines              |
+
+## Reparto del trabajo (parejo)
+
+|                      | @ericroco                        | @ricardofel                       | @Dacampoverde11                          |
+| -------------------- | -------------------------------- | --------------------------------- | ---------------------------------------- |
+| **Specs**            | 00 Visión, 01 Mapa               | 02 Programa, 04 Datos             | 03 Lugares, 05 Calidad                   |
+| **Código**           | `src/app`, `features/map`        | `features/schedule`, `src/shared` | `features/venues`                        |
+| **Calidad**          | repo y configuración raíz        | GraphDB (`graph/`)                | CI, E2E y SonarQube (`.github/`, `e2e/`) |
+| **Arquitectura 4+1** | Contexto, Escenarios, Decisiones | Vista Lógica, Vista de Procesos   | Vista de Desarrollo, Vista Física        |
+| **Video**            | ~1:35                            | ~1:40                             | ~1:35                                    |
 
 ## Flujo SDD
 

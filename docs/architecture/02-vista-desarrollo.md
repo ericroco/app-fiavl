@@ -1,5 +1,7 @@
 # Vista de desarrollo
 
+**Responsable:** @Dacampoverde11
+
 Cómo se organiza el código y cómo trabaja el equipo.
 
 ## Estructura de módulos

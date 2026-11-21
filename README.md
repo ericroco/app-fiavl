@@ -36,8 +36,10 @@ Para probarla como app en el celular: `npm run build && npm run preview -- --hos
 
 ## Equipo y propiedad del código
 
-| Persona         | Carpeta                                         |
-| --------------- | ----------------------------------------------- |
-| @ericroco       | `src/app`, `src/shared`, `src/features/map`, CI |
-| @ricardofel     | `src/features/schedule`                         |
-| @Dacampoverde11 | `src/features/venues`, `src/data/venues.json`   |
+Reparto parejo: cada persona tiene 2 specs, 1 módulo de código, 1 área de calidad y 2 vistas de la arquitectura 4+1 (detalle en [specs/README.md](specs/README.md)).
+
+| Persona         | Código                                | Calidad                   | Specs  |
+| --------------- | ------------------------------------- | ------------------------- | ------ |
+| @ericroco       | `src/app`, `src/features/map`         | repo y configuración raíz | 00, 01 |
+| @ricardofel     | `src/features/schedule`, `src/shared` | GraphDB (`graph/`)        | 02, 04 |
+| @Dacampoverde11 | `src/features/venues`                 | CI, E2E y SonarQube       | 03, 05 |

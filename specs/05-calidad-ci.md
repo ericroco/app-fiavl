@@ -1,6 +1,6 @@
 # 05 · Calidad y pipelines
 
-**Dueño:** @ericroco · **Código:** `.github/workflows/` · **Estado:** implementada
+**Dueño:** @Dacampoverde11 · **Código:** `.github/workflows/`, `e2e/`, `sonar-project.properties` · **Estado:** implementada
 
 ## Requisitos
 
@@ -41,3 +41,21 @@
 ### CAL-08 · Check único requerido
 
 - `CI OK` agrega el resultado de `quality`, `test`, `build`, `e2e`, `graphdb` y `sonarqube`; es el único check obligatorio para mergear.
+
+## Trabajo pendiente (Dacampo)
+
+### CAL-09 · E2E por funcionalidad
+
+- Un E2E (Playwright, móvil) por cada requisito principal de las specs 01, 02 y 03, ampliando `e2e/`: burbuja del mapa, cambio de día y filtro en el programa, buscador y detalle de lugares.
+
+### CAL-10 · Accesibilidad automática
+
+- Agregar `@axe-core/playwright` y verificar que cada pantalla (mapa, programa, lugares, detalle) no tenga violaciones críticas ni serias.
+
+### CAL-11 · Mantener SonarQube en verde
+
+- Revisar el resumen de métricas del job `sonarqube` en cada PR; corregir bugs, vulnerabilidades y _code smells_ reportados, y ajustar `sonar-project.properties` (exclusiones, cobertura) cuando corresponda.
+
+### CAL-12 · Guía de lectura del CI
+
+- Documentar en `.github/README.md` qué hace cada job, cómo reproducir localmente los que se pueden (lint, tipos, tests, E2E) y cómo interpretar un fallo de `graphdb` o `sonarqube`.

@@ -1,15 +1,17 @@
 # Arquitectura · modelo 4+1 de Kruchten
 
+**Responsable:** @ericroco
+
 Aplicación **FIAVL**: PWA informativa del Festival Internacional de Artes Vivas Loja. Diagramas en Mermaid (se renderizan en GitHub).
 
-| Vista                        | Audiencia                  | Documento                                        |
-| ---------------------------- | -------------------------- | ------------------------------------------------ |
-| Lógica                       | Analistas, desarrolladores | [01-vista-logica.md](01-vista-logica.md)         |
-| Desarrollo                   | Desarrolladores            | [02-vista-desarrollo.md](02-vista-desarrollo.md) |
-| Procesos                     | Integradores               | [03-vista-procesos.md](03-vista-procesos.md)     |
-| Física (despliegue)          | Operación                  | [04-vista-fisica.md](04-vista-fisica.md)         |
-| +1 Escenarios (casos de uso) | Todos                      | [05-escenarios.md](05-escenarios.md)             |
-| Decisiones (ADR)             | Todos                      | [06-decisiones.md](06-decisiones.md)             |
+| Vista                        | Audiencia                  | Documento                                        | Responsable     |
+| ---------------------------- | -------------------------- | ------------------------------------------------ | --------------- |
+| Lógica                       | Analistas, desarrolladores | [01-vista-logica.md](01-vista-logica.md)         | @ricardofel     |
+| Desarrollo                   | Desarrolladores            | [02-vista-desarrollo.md](02-vista-desarrollo.md) | @Dacampoverde11 |
+| Procesos                     | Integradores               | [03-vista-procesos.md](03-vista-procesos.md)     | @ricardofel     |
+| Física (despliegue)          | Operación                  | [04-vista-fisica.md](04-vista-fisica.md)         | @Dacampoverde11 |
+| +1 Escenarios (casos de uso) | Todos                      | [05-escenarios.md](05-escenarios.md)             | @ericroco       |
+| Decisiones (ADR)             | Todos                      | [06-decisiones.md](06-decisiones.md)             | @ericroco       |
 
 ## Contexto del sistema
 

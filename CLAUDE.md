@@ -8,13 +8,13 @@ Responde y escribe textos de UI **en español**. Hora de referencia: `America/Gu
 
 El repo lo trabajan tres personas, cada una con su carpeta. **Averigua quién es el usuario** (`git config user.name` o pregúntale) y trabaja solo en su zona:
 
-| Persona               | GitHub            | Puede editar                                                                                          |
-| --------------------- | ----------------- | ----------------------------------------------------------------------------------------------------- |
-| Eric (dueño del repo) | `@ericroco`       | `src/app`, `src/shared`, `src/features/map`, `.github`, `graph`, config                               |
-| Ricardo               | `@ricardofel`     | `src/features/schedule/`, `specs/02-programa.md`, `src/data/events/ricardo.json`                      |
-| Dacampo               | `@Dacampoverde11` | `src/features/venues/`, `specs/03-lugares.md`, `src/data/venues.json`, `src/data/events/dacampo.json` |
+| Persona               | GitHub            | Puede editar                                                                                                                                                                                                                                                            |
+| --------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Eric (dueño del repo) | `@ericroco`       | `src/app`, `src/features/map`, `specs/00-*`, `specs/01-*`, `docs/architecture` (README, escenarios, decisiones), configuración raíz (`package.json`, `vite.config.ts`…), `src/data/events/eric.json`                                                                    |
+| Ricardo               | `@ricardofel`     | `src/features/schedule/`, **`src/shared/`** (tipos, selectores, validación), **`graph/`** (GraphDB/SPARQL), `specs/02-*`, `specs/04-*`, `docs/architecture` (vista lógica y de procesos), `src/data/events/ricardo.json`                                                |
+| Dacampo               | `@Dacampoverde11` | `src/features/venues/`, **`.github/`**, **`e2e/`**, `playwright.config.ts`, **`sonar-project.properties`** (CI, E2E, SonarQube), `specs/03-*`, `specs/05-*`, `docs/architecture` (vista de desarrollo y física), `src/data/venues.json`, `src/data/events/dacampo.json` |
 
-**Nunca edites archivos de otra persona ni `src/shared/`, `src/app/`, `.github/`, `graph/` o la configuración raíz** si no eres Eric. Si necesitas un cambio ahí, dilo al usuario para que abra un issue. Esta regla evita conflictos de merge, que es un requisito del proyecto.
+**Nunca edites archivos de otra persona.** Si necesitas un cambio en una zona ajena, dilo al usuario para que abra un issue o se lo pida a su dueño (ver `.github/CODEOWNERS`). Esta regla evita conflictos de merge, que es un requisito del proyecto.
 
 ## Metodología: Specification-Driven Development
 

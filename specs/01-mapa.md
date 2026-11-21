@@ -32,3 +32,17 @@
 
 - Unit: `VenuePopup.test.tsx`, `MapView.test.tsx`.
 - E2E: `e2e/app.spec.ts` (marcadores, burbuja, salto al detalle).
+
+## Trabajo pendiente (Eric)
+
+### MAP-06 · Encuadrar todos los lugares
+
+- **Cuando** abro el mapa, **entonces** el encuadre inicial incluye todos los marcadores (`fitBounds`) con un margen razonable, en vez de un zoom fijo.
+
+### MAP-07 · Resaltar lugares con eventos en curso
+
+- **Dado** que hay un evento ocurriendo ahora en un lugar (`isHappeningNow`), **entonces** su marcador se ve destacado y la burbuja lo marca como "Ahora".
+
+### MAP-08 · Botón "Mi ubicación"
+
+- **Cuando** toco el botón y concedo el permiso, **entonces** el mapa muestra mi posición; si lo niego o no está disponible, veo un mensaje claro y el mapa sigue funcionando. La ubicación no se guarda ni se envía a ningún servidor.

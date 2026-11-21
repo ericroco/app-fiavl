@@ -1,5 +1,7 @@
 # Vista lógica
 
+**Responsable:** @ricardofel
+
 Qué conceptos maneja el sistema y cómo se relacionan.
 
 ## Modelo de dominio

@@ -1,5 +1,7 @@
 # Vista física (despliegue)
 
+**Responsable:** @Dacampoverde11
+
 Dónde corre cada cosa.
 
 ```mermaid

@@ -1,6 +1,6 @@
 # 04 · Contrato de datos
 
-**Dueño:** @ericroco · **Código:** `src/shared/` · **Estado:** implementada
+**Dueño:** @ricardofel · **Código:** `src/shared/`, `graph/` · **Estado:** implementada
 
 ## Fuentes
 
@@ -34,4 +34,19 @@ Fechas: ISO 8601 con zona de Ecuador, p. ej. `2026-11-26T19:00:00-05:00`.
 
 ### DAT-03 · Cambios al contrato
 
-- Cambiar `types.ts` o `selectors.ts` requiere PR aprobado por @ericroco y aviso a los demás.
+- Cambiar `types.ts` o `selectors.ts` requiere PR aprobado por @ricardofel (dueño de la capa de datos) y aviso a los demás.
+
+## Trabajo pendiente (Ricardo)
+
+### DAT-04 · Más pruebas de calidad en GraphDB
+
+- Ampliar `graph/queries/` con: eventos fuera del rango de fechas del festival, duración sospechosa (> 6 h) como aviso, disciplinas escritas de forma inconsistente (`Teatro` vs `teatro`) como aviso, y lugares con el mismo nombre.
+- Cada consulta nueva documenta en `graph/README.md` un ejemplo de dato malo que la dispara.
+
+### DAT-05 · Selectores que necesita el programa
+
+- Agregar a `src/shared/selectors.ts`, con tests: `disciplines(events)` (lista única ordenada) y `eventsByDiscipline(events, discipline)`. Los consumirá `features/schedule` (PRG-03).
+
+### DAT-06 · Documentar la ontología
+
+- `graph/README.md` explica el modelo RDF (clases, propiedades), cómo se generan los datos y cómo leer un fallo del job `graphdb` en GitHub Actions.

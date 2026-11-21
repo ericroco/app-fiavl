@@ -8,8 +8,9 @@ Lee primero el `CLAUDE.md` de la raíz y tu spec: **`specs/03-lugares.md`** (req
 - `specs/03-lugares.md`
 - `src/data/venues.json` (los lugares del festival)
 - `src/data/events/dacampo.json` (tus eventos del cronograma)
+- `.github/**`, `e2e/**`, `playwright.config.ts`, `sonar-project.properties` y `specs/05-calidad-ci.md` — **eres el dueño del CI, los E2E y SonarQube**; ver `.github/CLAUDE.md`
 
-Todo lo demás es de otra persona. Si necesitas un selector nuevo en `src/shared/selectors.ts` o un cambio en `src/app/`, pídele a Eric que abra un issue; no lo edites tú.
+Todo lo demás es de otra persona. Si necesitas un selector nuevo en `src/shared/selectors.ts`, pídeselo a Ricardo (dueño de la capa de datos); si necesitas un cambio en `src/app/`, a Eric.
 
 ## Estado actual
 
