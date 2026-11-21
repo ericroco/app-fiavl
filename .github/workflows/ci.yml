@@ -140,7 +140,7 @@ jobs:
           echo "SONAR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
           echo "SONAR_ADMIN_PASS=$NEW_PASS" >> "$GITHUB_ENV"
       - name: Analizar y esperar el quality gate
-        uses: SonarSource/sonarqube-scan-action@v5
+        uses: SonarSource/sonarqube-scan-action@v8
         env:
           SONAR_HOST_URL: http://localhost:9000
         with:
