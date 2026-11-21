@@ -24,7 +24,7 @@
 ## ADR-4 · Estructura por features con dueño único
 
 - **Contexto:** tres personas editando a la vez y se quieren evitar conflictos de merge.
-- **Decisión:** `src/features/<x>/` con un dueño (CODEOWNERS), datos en archivos por persona y `shared/` cerrado al dueño del repo; las features solo se exponen por `index.ts`.
+- **Decisión:** `src/features/<x>/` con un dueño (CODEOWNERS), datos en archivos por persona y `shared/` a cargo del dueño de la capa de datos; las features solo se exponen por `index.ts`.
 - **Consecuencias:** PRs casi sin solapamiento; el shell (`App.tsx`) no cambia al crecer una feature.
 
 ## ADR-5 · Router por hash
@@ -36,3 +36,21 @@
 
 - **Decisión:** `specs/` con requisitos Dado/Cuando/Entonces; tests derivados de ellos; cada PR cita el ID del requisito.
 - **Consecuencias:** el contrato se acuerda antes de programar y la trazabilidad spec → test → código es explícita.
+
+## ADR-7 · Calidad de datos con GraphDB (RDF + SPARQL)
+
+- **Contexto:** el cronograma es el corazón de la app y lo cargan varias personas a mano; un lugar mal ubicado o un evento sin lugar arruinan el mapa.
+- **Decisión:** convertir `src/data` a RDF (`graph/rdf.mjs`) y validarlo con consultas SPARQL sobre GraphDB (`graph/queries/errors` hace fallar el CI; `warnings` solo avisa).
+- **Alternativas:** solo validación en TypeScript (no detecta solapamientos ni errores geográficos entre registros); una base SQL (más infraestructura sin beneficio).
+- **Consecuencias:** reglas declarativas y legibles por no programadores; el modelo queda listo para enlazar con datos abiertos. Corre **solo en GitHub Actions** (servicio efímero), sin instalar nada en local.
+
+## ADR-8 · SonarQube efímero en el pipeline
+
+- **Contexto:** se quiere análisis estático y quality gate sin pagar SonarCloud (repo privado) ni mantener un servidor.
+- **Decisión:** el job `sonarqube` levanta un SonarQube Community en el runner, crea un token temporal enmascarado, analiza con la cobertura `lcov` y espera el quality gate "Sonar way".
+- **Consecuencias:** sin secretos en el repo y sin servidor propio; las métricas quedan en el resumen de cada ejecución, pero no hay historial entre ejecuciones.
+
+## ADR-9 · Reparto de la propiedad del código y del trabajo
+
+- **Decisión:** cada integrante es dueño de 2 specs, 1 módulo, 1 área de calidad y 2 vistas de la arquitectura 4+1 (ver `specs/README.md` y `.github/CODEOWNERS`).
+- **Consecuencias:** carga pareja, sustentación repartida en tercios y revisiones automáticas por carpeta.

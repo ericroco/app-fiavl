@@ -30,10 +30,10 @@
 
 ## Verificación
 
-- Unit: `VenuePopup.test.tsx`, `MapView.test.tsx`.
+- Unit: `VenuePopup.test.tsx`, `MapView.test.tsx`, `geometry.test.ts` (MAP-06), `useNow.test.ts` y el "Ahora" de popup/marcador (MAP-07), `useLocate.test.ts` y `LocateButton.test.tsx` (MAP-08).
 - E2E: `e2e/app.spec.ts` (marcadores, burbuja, salto al detalle).
 
-## Trabajo pendiente (Eric)
+## Ampliaciones (implementadas)
 
 ### MAP-06 · Encuadrar todos los lugares
 

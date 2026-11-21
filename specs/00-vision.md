@@ -16,7 +16,7 @@ Una aplicación móvil (PWA instalable) **solo informativa**: muestra el mapa de
 
 ## Alcance (v1)
 
-- Mapa interactivo con marcadores por lugar y burbujas con eventos.
+- Mapa interactivo con marcadores por lugar, burbujas con eventos, resalte de lugares con eventos en curso y botón "Mi ubicación".
 - Programa agrupado por día.
 - Listado y detalle de lugares.
 - Funciona sin conexión una vez cargada (caché de la app y de teselas visitadas).
@@ -35,4 +35,4 @@ Una aplicación móvil (PWA instalable) **solo informativa**: muestra el mapa de
 ## Criterios de éxito
 
 - Un usuario nuevo llega a "qué hay en el Teatro Bolívar" en ≤ 2 toques.
-- CI en verde en `main` (lint, tipos, tests ≥ 80 %, build, e2e).
+- CI en verde en `main` (lint, tipos, tests ≥ 80 %, build, e2e, pruebas de datos en GraphDB y quality gate de SonarQube).
