@@ -1,5 +1,11 @@
 import { venueHref } from '../../app/useHashRoute'
-import { eventsByVenue, formatDay, formatTime, ecuadorDay } from '../../shared/selectors'
+import {
+  ecuadorDay,
+  eventsByVenue,
+  formatDay,
+  formatTime,
+  isHappeningNow,
+} from '../../shared/selectors'
 import type { FestivalEvent, Venue } from '../../shared/types'
 
 const MAX_EVENTS_IN_POPUP = 4
@@ -7,9 +13,11 @@ const MAX_EVENTS_IN_POPUP = 4
 interface VenuePopupProps {
   venue: Venue
   events: readonly FestivalEvent[]
+  /** Instante de referencia para marcar el evento "Ahora" (MAP-07). */
+  now?: Date
 }
 
-export function VenuePopup({ venue, events }: VenuePopupProps) {
+export function VenuePopup({ venue, events, now }: VenuePopupProps) {
   const venueEvents = eventsByVenue(events, venue.id)
   const shown = venueEvents.slice(0, MAX_EVENTS_IN_POPUP)
   const hidden = venueEvents.length - shown.length
@@ -23,6 +31,9 @@ export function VenuePopup({ venue, events }: VenuePopupProps) {
         <ul className="venue-popup__list">
           {shown.map((event) => (
             <li key={event.id}>
+              {now && isHappeningNow(event, now) && (
+                <span className="venue-popup__live">Ahora</span>
+              )}
               <strong>{event.title}</strong>
               <br />
               <small>
