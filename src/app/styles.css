@@ -1,0 +1,78 @@
+:root {
+  --color-primary: #7c2d12;
+  --color-bg: #fff7ed;
+  --color-text: #1c1917;
+  --color-muted: #57534e;
+  --color-card: #ffffff;
+  --color-border: #fed7aa;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.shell {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100%;
+}
+
+.shell__header {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 0.6rem 1rem;
+}
+
+.shell__header h1 {
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.shell__header p {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.shell__main {
+  position: relative;
+  overflow: auto;
+  min-height: 0;
+}
+
+.shell__tabs {
+  display: flex;
+  background: var(--color-card);
+  border-top: 1px solid var(--color-border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.shell__tabs a {
+  flex: 1;
+  text-align: center;
+  padding: 0.85rem 0.5rem;
+  min-height: 48px;
+  color: var(--color-muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.shell__tabs a[aria-current='page'] {
+  color: var(--color-primary);
+  border-top: 3px solid var(--color-primary);
+}

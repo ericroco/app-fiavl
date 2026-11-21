@@ -1,0 +1,42 @@
+import { venueHref } from '../../app/useHashRoute'
+import { eventsByVenue, formatDay, formatTime, ecuadorDay } from '../../shared/selectors'
+import type { FestivalEvent, Venue } from '../../shared/types'
+
+const MAX_EVENTS_IN_POPUP = 4
+
+interface VenuePopupProps {
+  venue: Venue
+  events: readonly FestivalEvent[]
+}
+
+export function VenuePopup({ venue, events }: VenuePopupProps) {
+  const venueEvents = eventsByVenue(events, venue.id)
+  const shown = venueEvents.slice(0, MAX_EVENTS_IN_POPUP)
+  const hidden = venueEvents.length - shown.length
+
+  return (
+    <div className="venue-popup">
+      <h2 className="venue-popup__title">{venue.name}</h2>
+      {venueEvents.length === 0 ? (
+        <p className="venue-popup__empty">Sin eventos programados en este lugar.</p>
+      ) : (
+        <ul className="venue-popup__list">
+          {shown.map((event) => (
+            <li key={event.id}>
+              <strong>{event.title}</strong>
+              <br />
+              <small>
+                {formatDay(ecuadorDay(event.start))} · {formatTime(event.start)} –{' '}
+                {formatTime(event.end)}
+              </small>
+            </li>
+          ))}
+        </ul>
+      )}
+      {hidden > 0 && <p className="venue-popup__more">y {hidden} más…</p>}
+      <a className="venue-popup__link" href={venueHref(venue.id)}>
+        Ver lugar
+      </a>
+    </div>
+  )
+}

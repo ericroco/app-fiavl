@@ -1,0 +1,42 @@
+.map {
+  height: 100%;
+  width: 100%;
+}
+
+.venue-marker {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.venue-popup__title {
+  font-size: 1rem;
+  margin: 0 0 0.4rem;
+}
+
+.venue-popup__list {
+  margin: 0 0 0.5rem;
+  padding-left: 1.1rem;
+}
+
+.venue-popup__list li {
+  margin-bottom: 0.4rem;
+}
+
+.venue-popup__empty,
+.venue-popup__more {
+  margin: 0 0 0.5rem;
+  color: var(--color-muted);
+}
+
+.venue-popup__link {
+  color: var(--color-primary);
+  font-weight: 600;
+}

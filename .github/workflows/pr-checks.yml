@@ -1,0 +1,24 @@
+name: PR checks
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-title:
+    name: Título con Conventional Commits
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validar título
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if ! printf '%s' "$PR_TITLE" | grep -Eq '^(feat|fix|refactor|docs|test|chore|perf|ci)(\([a-z0-9-]+\))?: .{3,}'; then
+            echo "El título del PR debe ser: <tipo>(<alcance opcional>): <descripción>"
+            echo "Tipos: feat, fix, refactor, docs, test, chore, perf, ci"
+            echo "Ejemplo: feat(schedule): filtrar eventos por disciplina"
+            exit 1
+          fi

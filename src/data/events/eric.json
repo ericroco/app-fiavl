@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ejemplo-001",
+    "title": "[Ejemplo] Función inaugural de teatro",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-26T19:00:00-05:00",
+    "end": "2026-11-26T20:30:00-05:00",
+    "discipline": "Teatro",
+    "company": "Compañía de ejemplo",
+    "country": "Ecuador",
+    "description": "Evento de ejemplo para desarrollo. Reemplazar con el cronograma oficial.",
+    "free": true
+  },
+  {
+    "id": "ejemplo-002",
+    "title": "[Ejemplo] Danza contemporánea en la plaza",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-26T17:00:00-05:00",
+    "end": "2026-11-26T18:00:00-05:00",
+    "discipline": "Danza",
+    "free": true
+  },
+  {
+    "id": "ejemplo-003",
+    "title": "[Ejemplo] Circo y acrobacia",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-27T16:00:00-05:00",
+    "end": "2026-11-27T17:30:00-05:00",
+    "discipline": "Circo",
+    "free": true
+  }
+]

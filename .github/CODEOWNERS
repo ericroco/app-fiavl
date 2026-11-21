@@ -1,0 +1,16 @@
+# Cada carpeta tiene un dueño: GitHub le pide revisión automáticamente.
+# El resto (config, CI, shell, contrato de datos) es del dueño del repo.
+*                         @ericroco
+
+/src/features/schedule/   @ricardofel
+/specs/02-programa.md     @ricardofel
+/src/data/events/ricardo.json @ricardofel
+
+/src/features/venues/     @Dacampoverde11
+/specs/03-lugares.md      @Dacampoverde11
+/src/data/venues.json     @Dacampoverde11
+/src/data/events/dacampo.json @Dacampoverde11
+
+/src/features/map/        @ericroco
+/src/shared/              @ericroco
+/.github/                 @ericroco

@@ -1,0 +1,34 @@
+# 01 · Mapa
+
+**Dueño:** @ericroco · **Código:** `src/features/map/` · **Estado:** implementada
+
+## Requisitos
+
+### MAP-01 · Mapa centrado en Loja
+
+- **Dado** que abro la app, **cuando** carga la pantalla inicial, **entonces** veo un mapa de OpenStreetMap centrado en Loja (zoom 14) con atribución visible.
+
+### MAP-02 · Un marcador por lugar
+
+- **Dado** que existen N lugares en `src/data/venues.json`, **cuando** se muestra el mapa, **entonces** hay exactamente N marcadores en sus coordenadas.
+- El marcador muestra la **cantidad de eventos** del lugar.
+
+### MAP-03 · Burbuja con eventos
+
+- **Dado** el mapa, **cuando** toco el marcador de "Teatro Bolívar", **entonces** se abre una burbuja con el nombre del lugar y sus eventos ordenados por hora (título, día, hora de inicio–fin).
+- Si hay más de 4 eventos, se muestran 4 y el texto "y N más…".
+- Si no hay eventos, se muestra "Sin eventos programados en este lugar."
+
+### MAP-04 · Salto al detalle
+
+- **Cuando** toco "Ver lugar" en la burbuja, **entonces** navego a `#/venues/<id>` (spec 03).
+
+### MAP-05 · Móvil primero y sin conexión
+
+- El mapa ocupa todo el espacio entre cabecera y barra inferior en 390 px de ancho.
+- Las teselas visitadas se cachean (Service Worker, `CacheFirst`, 14 días).
+
+## Verificación
+
+- Unit: `VenuePopup.test.tsx`, `MapView.test.tsx`.
+- E2E: `e2e/app.spec.ts` (marcadores, burbuja, salto al detalle).
