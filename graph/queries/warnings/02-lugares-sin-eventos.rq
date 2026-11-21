@@ -1,0 +1,7 @@
+# Lugares del mapa que no tienen ningún evento (burbuja vacía).
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT ?lugar WHERE {
+  ?lugar a fiavl:Venue .
+  FILTER NOT EXISTS { ?evento fiavl:heldAt ?lugar }
+}

@@ -1,0 +1,10 @@
+# Dos eventos distintos en el mismo lugar a la misma hora.
+# Es un aviso (no un error) porque un lugar grande puede tener varios escenarios.
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT ?lugar ?eventoA ?eventoB WHERE {
+  ?eventoA a fiavl:Event ; fiavl:heldAt ?lugar ; fiavl:start ?inicioA ; fiavl:end ?finA .
+  ?eventoB a fiavl:Event ; fiavl:heldAt ?lugar ; fiavl:start ?inicioB ; fiavl:end ?finB .
+  FILTER (STR(?eventoA) < STR(?eventoB))
+  FILTER (?inicioA < ?finB && ?inicioB < ?finA)
+}

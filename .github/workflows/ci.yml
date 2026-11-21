@@ -81,11 +81,87 @@ jobs:
           path: playwright-report/
           retention-days: 7
 
+  graphdb:
+    name: Pruebas de datos (GraphDB + SPARQL)
+    runs-on: ubuntu-latest
+    services:
+      graphdb:
+        image: ontotext/graphdb:10.8.5
+        ports:
+          - 7200:7200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Cargar el cronograma como RDF y ejecutar las consultas SPARQL
+        run: npm run graph:test
+
+  sonarqube:
+    name: SonarQube (calidad y quality gate)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tests con cobertura (genera coverage/lcov.info)
+        run: npm run test:coverage
+      - name: Iniciar SonarQube efímero
+        run: |
+          sudo sysctl -w vm.max_map_count=524288
+          docker run -d --name sonarqube -p 9000:9000 \
+            -e SONAR_ES_BOOTSTRAP_CHECKS_DISABLE=true sonarqube:community
+      - name: Esperar a que SonarQube esté listo
+        run: |
+          for i in $(seq 1 90); do
+            status=$(curl -s http://localhost:9000/api/system/status | jq -r .status 2>/dev/null || true)
+            echo "estado: ${status:-arrancando}"
+            if [ "$status" = "UP" ]; then exit 0; fi
+            sleep 5
+          done
+          docker logs sonarqube | tail -50
+          exit 1
+      - name: Crear credenciales temporales
+        run: |
+          NEW_PASS="$(openssl rand -hex 12)Aa1!"
+          echo "::add-mask::$NEW_PASS"
+          curl -sf -u admin:admin -X POST http://localhost:9000/api/users/change_password \
+            -d login=admin -d previousPassword=admin --data-urlencode "password=$NEW_PASS"
+          TOKEN=$(curl -sf -u "admin:$NEW_PASS" -X POST \
+            http://localhost:9000/api/user_tokens/generate -d name=ci | jq -r .token)
+          echo "::add-mask::$TOKEN"
+          echo "SONAR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          echo "SONAR_ADMIN_PASS=$NEW_PASS" >> "$GITHUB_ENV"
+      - name: Analizar y esperar el quality gate
+        uses: SonarSource/sonarqube-scan-action@v5
+        env:
+          SONAR_HOST_URL: http://localhost:9000
+        with:
+          args: -Dsonar.qualitygate.wait=true
+      - name: Resumen de métricas
+        if: always()
+        run: |
+          {
+            echo "### SonarQube"
+            echo "| Métrica | Valor |"
+            echo "| --- | --- |"
+            curl -s -u "admin:$SONAR_ADMIN_PASS" \
+              "http://localhost:9000/api/measures/component?component=app-fiavl&metricKeys=coverage,bugs,vulnerabilities,code_smells,duplicated_lines_density,security_hotspots" \
+              | jq -r '.component.measures[]? | "| \(.metric) | \(.value) |"'
+          } >> "$GITHUB_STEP_SUMMARY"
+
   # Job único para marcar como "required" en la protección de ramas.
   ci-ok:
     name: CI OK
     if: always()
-    needs: [quality, test, build, e2e]
+    needs: [quality, test, build, e2e, graphdb, sonarqube]
     runs-on: ubuntu-latest
     steps:
       - name: Verificar resultado de todos los jobs

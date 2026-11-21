@@ -1,0 +1,10 @@
+# Todo evento debe tener una disciplina no vacía (la usa el filtro del programa).
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT ?evento WHERE {
+  ?evento a fiavl:Event .
+  FILTER NOT EXISTS {
+    ?evento fiavl:discipline ?d .
+    FILTER (STRLEN(STR(?d)) > 0)
+  }
+}

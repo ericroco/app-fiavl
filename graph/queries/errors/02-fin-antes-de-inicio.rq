@@ -1,0 +1,9 @@
+# Un evento debe terminar después de empezar.
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT ?evento ?inicio ?fin WHERE {
+  ?evento a fiavl:Event ;
+          fiavl:start ?inicio ;
+          fiavl:end ?fin .
+  FILTER (?fin <= ?inicio)
+}

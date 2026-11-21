@@ -1,0 +1,8 @@
+# Recordatorio: quedan eventos (o lugares con nombre) marcados como [Ejemplo].
+# Deben reemplazarse con el cronograma oficial antes de la entrega.
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?recurso ?etiqueta WHERE {
+  ?recurso rdfs:label ?etiqueta .
+  FILTER (CONTAINS(LCASE(STR(?etiqueta)), "[ejemplo]"))
+}

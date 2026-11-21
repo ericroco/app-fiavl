@@ -1,0 +1,10 @@
+# Todo evento debe realizarse en un lugar que exista.
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT ?evento WHERE {
+  ?evento a fiavl:Event .
+  FILTER NOT EXISTS {
+    ?evento fiavl:heldAt ?lugar .
+    ?lugar a fiavl:Venue .
+  }
+}

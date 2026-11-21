@@ -41,8 +41,17 @@ export default defineConfig({
     css: false,
     coverage: {
       provider: 'v8',
-      include: ['src/**/*.{ts,tsx}'],
-      exclude: ['src/main.tsx', 'src/test-setup.ts', 'src/**/*.test.{ts,tsx}', 'src/vite-env.d.ts'],
+      reporter: ['text', 'lcov', 'html'],
+      include: ['src/**/*.{ts,tsx}', 'graph/*.mjs'],
+      exclude: [
+        'src/main.tsx',
+        'src/test-setup.ts',
+        'src/**/*.test.{ts,tsx}',
+        'src/vite-env.d.ts',
+        // Se prueban de punta a punta en el job "graphdb" de CI, no con unit tests.
+        'graph/export-rdf.mjs',
+        'graph/run-tests.mjs',
+      ],
       thresholds: { lines: 80, functions: 80, statements: 80, branches: 70 },
     },
   },

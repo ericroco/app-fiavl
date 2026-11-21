@@ -1,0 +1,16 @@
+# Las coordenadas de cada lugar deben caer dentro de Loja.
+# Caja aproximada: latitud -4.10 a -3.90, longitud -79.30 a -79.10.
+# Detecta típicos errores de captura (signo invertido, lat/lng intercambiadas).
+PREFIX fiavl: <https://fiavl.example/ns#>
+PREFIX geo:   <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX xsd:   <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?lugar ?lat ?lng WHERE {
+  ?lugar a fiavl:Venue ;
+         geo:lat ?lat ;
+         geo:long ?lng .
+  FILTER (
+    ?lat < "-4.10"^^xsd:decimal || ?lat > "-3.90"^^xsd:decimal ||
+    ?lng < "-79.30"^^xsd:decimal || ?lng > "-79.10"^^xsd:decimal
+  )
+}

@@ -1,0 +1,52 @@
+@prefix fiavl: <https://fiavl.example/ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix geo:   <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+
+# Ontología mínima del Festival Internacional de Artes Vivas Loja (FIAVL).
+# Refleja el contrato de src/shared/types.ts (ver specs/04-datos.md).
+
+<https://fiavl.example/ns> a owl:Ontology ;
+  rdfs:label "Ontología FIAVL"@es .
+
+fiavl:Venue a owl:Class ;
+  rdfs:label "Lugar"@es ;
+  rdfs:comment "Espacio físico de Loja donde ocurren eventos del festival."@es .
+
+fiavl:Event a owl:Class ;
+  rdfs:label "Evento"@es ;
+  rdfs:comment "Función o actividad del programa del festival."@es .
+
+fiavl:heldAt a owl:ObjectProperty ;
+  rdfs:label "se realiza en"@es ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range fiavl:Venue .
+
+fiavl:start a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range xsd:dateTime .
+
+fiavl:end a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range xsd:dateTime .
+
+fiavl:discipline a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range xsd:string .
+
+fiavl:company a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range xsd:string .
+
+fiavl:country a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range xsd:string .
+
+fiavl:free a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Event ;
+  rdfs:range xsd:boolean .
+
+fiavl:address a owl:DatatypeProperty ;
+  rdfs:domain fiavl:Venue ;
+  rdfs:range xsd:string .

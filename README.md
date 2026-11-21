@@ -25,6 +25,8 @@ Para probarla como app en el celular: `npm run build && npm run preview -- --hos
 | `npm run format`        | prettier                          |
 | `npm run build`         | build de producción + PWA         |
 
+> **GraphDB** (pruebas SPARQL de los datos) y **SonarQube** (calidad y quality gate) corren **solo en GitHub Actions**; no hay que instalarlos en local. Detalle en [specs/05-calidad-ci.md](specs/05-calidad-ci.md).
+
 ## Cómo trabajamos
 
 - **SDD**: la spec va primero → [specs/README.md](specs/README.md)
