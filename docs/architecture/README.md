@@ -21,6 +21,7 @@ flowchart LR
   APP -->|teselas del mapa| OSM[(OpenStreetMap<br/>tile servers)]
   DEV([Equipo de desarrollo]) -->|PR + CI| REPO[(Repositorio GitHub)]
   REPO -->|build estático| APP
+  REPO -->|GitHub Actions| QA[[Tests · GraphDB SPARQL · SonarQube]]
 ```
 
 No hay backend ni base de datos: los datos son JSON versionados en el repositorio y se empaquetan en el build.

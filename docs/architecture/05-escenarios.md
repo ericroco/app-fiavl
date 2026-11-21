@@ -12,17 +12,21 @@ flowchart LR
   A --> UC3((Consultar programa por día))
   A --> UC4((Ver detalle y cómo llegar))
   A --> UC5((Usar sin conexión))
+  A --> UC6((Ver qué ocurre ahora))
+  A --> UC7((Ubicarme en el mapa))
   UC2 -.incluye.-> UC1
   UC4 -.extiende.-> UC2
 ```
 
-| ID  | Escenario                                   | Spec       | Vistas que lo sostienen                                             |
-| --- | ------------------------------------------- | ---------- | ------------------------------------------------------------------- |
-| UC1 | Explorar el mapa y ver marcadores           | MAP-01/02  | Lógica (Venue), Procesos (arranque), Física (OSM)                   |
-| UC2 | Tocar un marcador y ver la burbuja          | MAP-03/04  | Lógica (selectors), Procesos (secuencia), Desarrollo (features/map) |
-| UC3 | Ver el programa de un día y filtrar         | PRG-01..05 | Lógica (FestivalEvent), Desarrollo (features/schedule)              |
-| UC4 | Abrir el detalle de un lugar                | LUG-03/04  | Procesos (navegación), Desarrollo (features/venues)                 |
-| UC5 | Abrir la app sin red tras una visita previa | MAP-05     | Procesos (Service Worker), Física (cliente)                         |
+| ID  | Escenario                                   | Spec       | Vistas que lo sostienen                                                                        |
+| --- | ------------------------------------------- | ---------- | ---------------------------------------------------------------------------------------------- |
+| UC1 | Explorar el mapa y ver marcadores           | MAP-01/02  | Lógica (Venue), Procesos (arranque), Física (OSM)                                              |
+| UC2 | Tocar un marcador y ver la burbuja          | MAP-03/04  | Lógica (selectors), Procesos (secuencia), Desarrollo (features/map)                            |
+| UC3 | Ver el programa de un día y filtrar         | PRG-01..05 | Lógica (FestivalEvent), Desarrollo (features/schedule)                                         |
+| UC4 | Abrir el detalle de un lugar                | LUG-03/04  | Procesos (navegación), Desarrollo (features/venues)                                            |
+| UC5 | Abrir la app sin red tras una visita previa | MAP-05     | Procesos (Service Worker), Física (cliente)                                                    |
+| UC6 | Ver qué lugares tienen un evento en curso   | MAP-07     | Lógica (`isHappeningNow`), Procesos (`useNow` refresca cada minuto), Desarrollo (features/map) |
+| UC7 | Ubicarme en el mapa con "Mi ubicación"      | MAP-08     | Procesos (permiso del navegador, sin enviar datos), Física (solo cliente)                      |
 
 ## Escenario guía (demo del video)
 
