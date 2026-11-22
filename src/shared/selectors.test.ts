@@ -6,6 +6,7 @@ import {
   eventsByDay,
   eventsByVenue,
   formatDay,
+  formatShortDay,
   formatTime,
   isHappeningNow,
   sortEvents,
@@ -76,6 +77,10 @@ describe('selectors', () => {
 
   it('formats times in Ecuador local time', () => {
     expect(formatTime('2026-11-26T19:05:00-05:00')).toBe('19:05')
+  })
+
+  it('formats a short day label', () => {
+    expect(formatShortDay('2026-11-12')).toBe('jue 12')
   })
 
   it('formats a day in Spanish', () => {

@@ -45,6 +45,15 @@ export const formatTime = (iso: string): string =>
     hour12: false,
   }).format(new Date(iso))
 
+/** Etiqueta corta de un día (YYYY-MM-DD), p. ej. "jue 12". */
+export const formatShortDay = (day: string): string => {
+  const date = new Date(`${day}T12:00:00Z`)
+  const weekday = new Intl.DateTimeFormat('es-EC', { timeZone: 'UTC', weekday: 'short' })
+    .format(date)
+    .replace('.', '')
+  return `${weekday} ${date.getUTCDate()}`
+}
+
 export const formatDay = (day: string): string =>
   new Intl.DateTimeFormat('es-EC', {
     timeZone: 'UTC',
