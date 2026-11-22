@@ -19,6 +19,15 @@ export const eventDays = (events: readonly FestivalEvent[]): string[] =>
 export const eventsByDay = (events: readonly FestivalEvent[], day: string): FestivalEvent[] =>
   sortEvents(events.filter((e) => ecuadorDay(e.start) === day))
 
+/** Disciplinas únicas, ordenadas alfabéticamente en español (DAT-05). */
+export const disciplines = (events: readonly FestivalEvent[]): string[] =>
+  [...new Set(events.map((e) => e.discipline))].sort((a, b) => a.localeCompare(b, 'es'))
+
+export const eventsByDiscipline = (
+  events: readonly FestivalEvent[],
+  discipline: string,
+): FestivalEvent[] => sortEvents(events.filter((e) => e.discipline === discipline))
+
 export const isHappeningNow = (event: FestivalEvent, now: Date): boolean =>
   now >= new Date(event.start) && now < new Date(event.end)
 

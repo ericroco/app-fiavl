@@ -1,4 +1,4 @@
-/** Contrato de datos compartido. Cambios aquí requieren PR aprobado por el dueño del repo. */
+/** Contrato de datos compartido. Cambios aquí requieren PR aprobado por @ricardofel (DAT-03). */
 
 export interface Venue {
   id: string
