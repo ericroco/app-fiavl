@@ -25,7 +25,7 @@ classDiagram
     fiavl:country?
     fiavl:free? xsd:boolean
   }
-  Event --> Venue : fiavl:heldAt
+  Event --> Venue : heldAt (se realiza en)
 ```
 
 | Término                                             | Tipo           | Viene de (JSON)                   |

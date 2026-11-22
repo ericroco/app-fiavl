@@ -95,7 +95,7 @@ sequenceDiagram
     RT->>G: SPARQL SELECT
     G-->>RT: filas (avisos)
   end
-  RT-->>GA: exit 1 si algún error devolvió filas; si no, exit 0
+  RT-->>GA: falla si algún error devolvió filas, si no pasa
 ```
 
 ## Concurrencia y sin conexión
