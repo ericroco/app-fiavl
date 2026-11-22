@@ -36,17 +36,24 @@ Fechas: ISO 8601 con zona de Ecuador, p. ej. `2026-11-26T19:00:00-05:00`.
 
 - Cambiar `types.ts` o `selectors.ts` requiere PR aprobado por @ricardofel (dueño de la capa de datos) y aviso a los demás.
 
-## Trabajo pendiente (Ricardo)
+## Ampliaciones (implementadas)
 
-### DAT-04 · Más pruebas de calidad en GraphDB
+### DAT-04 · Más pruebas de calidad en GraphDB ✅
 
 - Ampliar `graph/queries/` con: eventos fuera del rango de fechas del festival, duración sospechosa (> 6 h) como aviso, disciplinas escritas de forma inconsistente (`Teatro` vs `teatro`) como aviso, y lugares con el mismo nombre.
 - Cada consulta nueva documenta en `graph/README.md` un ejemplo de dato malo que la dispara.
 
-### DAT-05 · Selectores que necesita el programa
+### DAT-05 · Selectores que necesita el programa ✅
 
 - Agregar a `src/shared/selectors.ts`, con tests: `disciplines(events)` (lista única ordenada) y `eventsByDiscipline(events, discipline)`. Los consumirá `features/schedule` (PRG-03).
 
-### DAT-06 · Documentar la ontología
+### DAT-06 · Documentar la ontología ✅
 
 - `graph/README.md` explica el modelo RDF (clases, propiedades), cómo se generan los datos y cómo leer un fallo del job `graphdb` en GitHub Actions.
+
+## Notas de implementación
+
+- DAT-04: `errors/05-lugares-con-el-mismo-nombre` (error) y `warnings/04`, `05` y `06` (fuera del festival, duración > 6 h, disciplinas inconsistentes). "Fuera del festival" es aviso, no error, mientras existan datos `[Ejemplo]` con otras fechas. FIAVL 2026: del 12 al 22 de noviembre.
+- DAT-05: `disciplines`, `eventsByDiscipline` y, para las etiquetas del programa, `formatShortDay`.
+- DAT-06: ver [`graph/README.md`](../graph/README.md).
+- Cronograma: `ricardo.json` carga los eventos del programa oficial que ocurren en los lugares de `venues.json`. El PDF no trae hora de fin; se asume 1 h (2 h en festivales largos).
