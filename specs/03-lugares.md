@@ -1,8 +1,8 @@
 # 03 · Lugares
 
-**Dueño:** @Dacampoverde11 · **Código:** `src/features/venues/` · **Datos:** `src/data/venues.json`, `src/data/events/dacampo.json` · **Estado:** por implementar
+**Dueño:** @Dacampoverde11 · **Código:** `src/features/venues/` · **Datos:** `src/data/venues.json`, `src/data/events/dacampo.json` · **Estado:** implementada (LUG-01 … LUG-05)
 
-> Esta spec es tuya, Dacampo: ajústala en una rama `spec/lugares` antes de programar. Ya existen `VenuesView` y `VenueDetailView` mínimas; hay que llevarlas a lo de abajo.
+> Implementada en `src/features/venues/` (`VenuesView`, `VenueDetailView`, `VenueCard`, `VenueSearch`, `venueUtils`). Coordenadas de LUG-05 verificadas en OpenStreetMap (nov. 2026).
 
 ## Requisitos
 
@@ -34,4 +34,5 @@ Contrato en `specs/04-datos.md`. Si agregas un lugar, agrégalo también a los e
 
 ## Verificación
 
-Tests con Testing Library en `src/features/venues/*.test.tsx`.
+- Unitarios con Testing Library: `src/features/venues/*.test.ts(x)` (cada test cita su ID).
+- E2E (Playwright, móvil): `e2e/venues.spec.ts`.

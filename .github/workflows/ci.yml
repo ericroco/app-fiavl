@@ -17,8 +17,8 @@ jobs:
     name: Lint, tipos y formato
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -31,14 +31,14 @@ jobs:
     name: Tests unitarios y cobertura
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npm run test:coverage
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage
@@ -49,14 +49,14 @@ jobs:
     name: Build de producción
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npm run build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/
@@ -66,15 +66,15 @@ jobs:
     name: Pruebas E2E (Playwright)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: playwright-report
@@ -90,8 +90,8 @@ jobs:
         ports:
           - 7200:7200
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -103,10 +103,10 @@ jobs:
     name: SonarQube (calidad y quality gate)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -140,7 +140,7 @@ jobs:
           echo "SONAR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
           echo "SONAR_ADMIN_PASS=$NEW_PASS" >> "$GITHUB_ENV"
       - name: Analizar y esperar el quality gate
-        uses: SonarSource/sonarqube-scan-action@v5
+        uses: SonarSource/sonarqube-scan-action@v8
         env:
           SONAR_HOST_URL: http://localhost:9000
         with:
@@ -155,6 +155,13 @@ jobs:
             curl -s -u "admin:$SONAR_ADMIN_PASS" \
               "http://localhost:9000/api/measures/component?component=app-fiavl&metricKeys=coverage,bugs,vulnerabilities,code_smells,duplicated_lines_density,security_hotspots" \
               | jq -r '.component.measures[]? | "| \(.metric) | \(.value) |"'
+            echo ""
+            echo "#### Bugs, vulnerabilidades y code smells abiertos"
+            echo "| Tipo | Severidad | Archivo:línea | Regla | Mensaje |"
+            echo "| --- | --- | --- | --- | --- |"
+            curl -s -u "admin:$SONAR_ADMIN_PASS" \
+              "http://localhost:9000/api/issues/search?componentKeys=app-fiavl&resolved=false&ps=100" \
+              | jq -r '.issues[]? | "| \(.type) | \(.severity) | \(.component | sub("^app-fiavl:"; "")):\(.line // "-") | \(.rule) | \(.message | gsub("[|]"; "/")) |"'
           } >> "$GITHUB_STEP_SUMMARY"
 
   # Job único para marcar como "required" en la protección de ramas.

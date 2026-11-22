@@ -1,0 +1,114 @@
+/* Feature venues (Lugares) · dueño: Dacampo. Clases con prefijo venues-. */
+
+.venues {
+  padding: 1rem;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.venues__title {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--color-primary);
+}
+
+.venues__empty {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.venues__list,
+.venues-detail__events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.venues-search {
+  display: grid;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.venues-search__label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.venues-search__input {
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 2px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-card);
+  color: var(--color-text);
+}
+
+.venues-card {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
+  border-radius: 0.5rem;
+}
+
+.venues-card__link,
+.venues-detail__back,
+.venues-detail__directions {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.venues-card__address,
+.venues-card__count,
+.venues-detail__address,
+.venues-detail__when {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.venues-detail__directions {
+  padding: 0 1rem;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  text-decoration: none;
+}
+
+.venues-search__input:focus-visible,
+.venues-card__link:focus-visible,
+.venues-detail__back:focus-visible,
+.venues-detail__directions:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.venues-detail__subtitle {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.venues-detail__event {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.6rem 0.8rem;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+}
+
+.venues-detail__event-title {
+  font-weight: 600;
+}
+
+.venues-detail__discipline {
+  font-size: 0.85rem;
+  color: var(--color-primary);
+}

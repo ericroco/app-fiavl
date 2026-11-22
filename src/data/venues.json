@@ -2,41 +2,41 @@
   {
     "id": "teatro-bolivar",
     "name": "Teatro Bolívar",
-    "address": "Centro histórico de Loja",
-    "description": "[EJEMPLO] Teatro histórico del centro de Loja. Reemplazar con la descripción oficial.",
-    "lat": -3.9961,
-    "lng": -79.2019
+    "address": "Calle Vicente Rocafuerte, barrio Santo Domingo, centro histórico de Loja",
+    "description": "Teatro histórico del centro de Loja, escenario principal para funciones de teatro, danza y música en sala.",
+    "lat": -3.9982601,
+    "lng": -79.2007362
   },
   {
     "id": "plaza-independencia",
-    "name": "Plaza de la Independencia (Parque Central)",
-    "address": "Centro histórico de Loja",
-    "description": "[EJEMPLO] Plaza principal de la ciudad. Reemplazar con la descripción oficial.",
-    "lat": -3.9932,
-    "lng": -79.2042
+    "name": "Plaza de la Independencia (San Sebastián)",
+    "address": "Calles Bernardo Valdivieso y Lourdes, barrio San Sebastián, Loja",
+    "description": "Plaza colonial donde Loja proclamó su independencia el 18 de noviembre de 1820; su torre del reloj la hace ideal para artes escénicas al aire libre.",
+    "lat": -4.0015842,
+    "lng": -79.2012776
   },
   {
     "id": "puerta-ciudad",
     "name": "Puerta de la Ciudad",
-    "address": "Ingreso norte de Loja",
-    "description": "[EJEMPLO] Emblemático castillo-puerta de Loja. Reemplazar con la descripción oficial.",
-    "lat": -3.9783,
-    "lng": -79.2005
+    "address": "Av. Gran Colombia y Av. Universitaria, junto al puente Bolívar, Loja",
+    "description": "Edificio emblemático con forma de castillo que marca la entrada al centro de Loja; alberga galerías y un mirador.",
+    "lat": -3.9895469,
+    "lng": -79.2041424
   },
   {
     "id": "casa-cultura-loja",
     "name": "Casa de la Cultura Ecuatoriana, Núcleo de Loja",
-    "address": "Loja",
-    "description": "[EJEMPLO] Espacio cultural. Verificar dirección y coordenadas.",
-    "lat": -3.9955,
-    "lng": -79.2035
+    "address": "Calle Colón y Bernardo Valdivieso, barrio Central, Loja",
+    "description": "Centro cultural con auditorio y salas de exposición para obras de pequeño formato, talleres y conversatorios.",
+    "lat": -3.9952019,
+    "lng": -79.2014847
   },
   {
     "id": "parque-jipiro",
     "name": "Parque Recreacional Jipiro",
-    "address": "Norte de Loja",
-    "description": "[EJEMPLO] Parque con espacios abiertos para funciones al aire libre. Verificar coordenadas.",
-    "lat": -3.9667,
-    "lng": -79.2009
+    "address": "Av. Salvador Bustamante Celi, barrio La Paz, norte de Loja",
+    "description": "Parque familiar con laguna y amplias zonas verdes, pensado para circo, títeres y funciones al aire libre.",
+    "lat": -3.97164,
+    "lng": -79.2039884
   }
 ]
