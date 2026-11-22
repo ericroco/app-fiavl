@@ -16,6 +16,8 @@ El repo lo trabajan tres personas, cada una con su carpeta. **Averigua quién es
 
 **Nunca edites archivos de otra persona.** Si necesitas un cambio en una zona ajena, dilo al usuario para que abra un issue o se lo pida a su dueño (ver `.github/CODEOWNERS`). Esta regla evita conflictos de merge, que es un requisito del proyecto.
 
+**Si eres Dacampo**, lee primero [`docs/PENDIENTES-DANIEL.md`](docs/PENDIENTES-DANIEL.md): lista lo que falta cerrar de tus specs y qué depende de Ricardo.
+
 ## Metodología: Specification-Driven Development
 
 1. **Lee tu spec** en `specs/` (y `specs/04-datos.md` para el contrato de datos). Es la fuente de verdad.
