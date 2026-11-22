@@ -47,10 +47,12 @@
 ### CAL-09 · E2E por funcionalidad
 
 - Un E2E (Playwright, móvil) por cada requisito principal de las specs 01, 02 y 03, ampliando `e2e/`: burbuja del mapa, cambio de día y filtro en el programa, buscador y detalle de lugares.
+- Estado: mapa (`e2e/app.spec.ts`) y lugares (`e2e/venues.spec.ts`) cubiertos. Programa pendiente hasta que se implementen PRG (selector de día y filtro).
 
 ### CAL-10 · Accesibilidad automática
 
 - Agregar `@axe-core/playwright` y verificar que cada pantalla (mapa, programa, lugares, detalle) no tenga violaciones críticas ni serias.
+- Estado: pendiente; requiere agregar la dependencia `@axe-core/playwright` en `package.json` (aprobación de @ericroco).
 
 ### CAL-11 · Mantener SonarQube en verde
 
@@ -59,3 +61,4 @@
 ### CAL-12 · Guía de lectura del CI
 
 - Documentar en `.github/README.md` qué hace cada job, cómo reproducir localmente los que se pueden (lint, tipos, tests, E2E) y cómo interpretar un fallo de `graphdb` o `sonarqube`.
+- Estado: hecho en [`.github/README.md`](../.github/README.md).
