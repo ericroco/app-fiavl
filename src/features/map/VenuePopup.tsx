@@ -5,6 +5,7 @@ import {
   formatDay,
   formatTime,
   isHappeningNow,
+  upcomingEvents,
 } from '../../shared/selectors'
 import type { FestivalEvent, Venue } from '../../shared/types'
 
@@ -19,8 +20,11 @@ interface VenuePopupProps {
 
 export function VenuePopup({ venue, events, now }: VenuePopupProps) {
   const venueEvents = eventsByVenue(events, venue.id)
-  const shown = venueEvents.slice(0, MAX_EVENTS_IN_POPUP)
-  const hidden = venueEvents.length - shown.length
+  // Primero lo que está en curso o por venir; si todo terminó, el historial completo.
+  const upcoming = now ? upcomingEvents(venueEvents, now) : venueEvents
+  const relevant = upcoming.length > 0 ? upcoming : venueEvents
+  const shown = relevant.slice(0, MAX_EVENTS_IN_POPUP)
+  const hidden = relevant.length - shown.length
 
   return (
     <div className="venue-popup">
