@@ -1,1 +1,627 @@
-[]
+[
+  {
+    "id": "ricardo-12-1100-zombie-manifiesto",
+    "title": "Zombie Manifiesto",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-12T11:00:00-05:00",
+    "end": "2026-11-12T12:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Abuela Katiusha",
+    "country": "Uruguay"
+  },
+  {
+    "id": "ricardo-12-2000-zombie-manifiesto",
+    "title": "Zombie Manifiesto",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-12T20:00:00-05:00",
+    "end": "2026-11-12T21:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Abuela Katiusha",
+    "country": "Uruguay"
+  },
+  {
+    "id": "ricardo-12-2100-au-d",
+    "title": "AU-D",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-12T21:00:00-05:00",
+    "end": "2026-11-12T22:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-12-2230-angel-velasquez-y-su-orquesta",
+    "title": "Angel Velásquez y su Orquesta",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-12T22:30:00-05:00",
+    "end": "2026-11-12T23:30:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-13-1000-el-magico-recuerdo-que-seremos",
+    "title": "El Mágico Recuerdo que Seremos",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-13T10:00:00-05:00",
+    "end": "2026-11-13T11:00:00-05:00",
+    "discipline": "Títeres",
+    "company": "Laboratorio Teatral D2 y Chimilingos",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-13-1800-bondi-beach",
+    "title": "Bondi Beach",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-13T18:00:00-05:00",
+    "end": "2026-11-13T19:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Deus Ex Machina",
+    "country": "Alemania - Ecuador"
+  },
+  {
+    "id": "ricardo-13-1800-maldita-tribu-fest",
+    "title": "Maldita Tribu Fest",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-13T18:00:00-05:00",
+    "end": "2026-11-13T20:00:00-05:00",
+    "discipline": "Música",
+    "company": "Maldita Tribu",
+    "free": true
+  },
+  {
+    "id": "ricardo-13-2000-sinfonia-de-mujeres",
+    "title": "Sinfonía de Mujeres",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-13T20:00:00-05:00",
+    "end": "2026-11-13T21:00:00-05:00",
+    "discipline": "Música",
+    "company": "Artemiss",
+    "free": true
+  },
+  {
+    "id": "ricardo-13-2130-cuando-el-corazon-canta",
+    "title": "Cuando el Corazón Canta",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-13T21:30:00-05:00",
+    "end": "2026-11-13T22:30:00-05:00",
+    "discipline": "Música",
+    "company": "Dos que Tres Music Band",
+    "free": true
+  },
+  {
+    "id": "ricardo-13-2230-juan-gabriel-sinfonico",
+    "title": "Juan Gabriel Sinfónico",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-13T22:30:00-05:00",
+    "end": "2026-11-13T23:30:00-05:00",
+    "discipline": "Música",
+    "company": "OSML",
+    "free": true
+  },
+  {
+    "id": "ricardo-14-1500-drum-fest",
+    "title": "Drum Fest",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-14T15:00:00-05:00",
+    "end": "2026-11-14T16:00:00-05:00",
+    "discipline": "Música",
+    "company": "Área de Percusión del Conservatorio Salvador Bustamante Celi",
+    "free": true
+  },
+  {
+    "id": "ricardo-14-1800-tres-hologramas",
+    "title": "Tres Hologramas",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-14T18:00:00-05:00",
+    "end": "2026-11-14T19:00:00-05:00",
+    "discipline": "Danza",
+    "company": "Compañía Nacional de Danza",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-14-2000-presentacion-de-ep",
+    "title": "Presentación de EP",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-14T20:00:00-05:00",
+    "end": "2026-11-14T21:00:00-05:00",
+    "discipline": "Música",
+    "company": "Chunchiman",
+    "free": true
+  },
+  {
+    "id": "ricardo-14-2100-roxanne-convergencia",
+    "title": "Roxanne Convergencia",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-14T21:00:00-05:00",
+    "end": "2026-11-14T22:00:00-05:00",
+    "discipline": "Música",
+    "company": "Roxanne",
+    "free": true
+  },
+  {
+    "id": "ricardo-14-2200-los-intrepidos",
+    "title": "Los Intrépidos",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-14T22:00:00-05:00",
+    "end": "2026-11-14T23:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-0900-elite-dance-fest-bailomaraton",
+    "title": "Élite Dance Fest: Bailomaratón",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-15T09:00:00-05:00",
+    "end": "2026-11-15T11:00:00-05:00",
+    "discipline": "Recreativo",
+    "company": "Élite Gym",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-1400-el-mundo-de-dondo",
+    "title": "El Mundo de Dondo",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-15T14:00:00-05:00",
+    "end": "2026-11-15T15:00:00-05:00",
+    "discipline": "Títeres",
+    "company": "Compañía Julia Sigliano",
+    "country": "Argentina",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-1400-loxa-metal-fest",
+    "title": "Loxa Metal Fest",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-15T14:00:00-05:00",
+    "end": "2026-11-15T16:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-1500-de-trapos-y-carton",
+    "title": "De Trapos y Cartón",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-15T15:00:00-05:00",
+    "end": "2026-11-15T16:00:00-05:00",
+    "discipline": "Títeres",
+    "company": "Asociación Cultural Concolorcorvo",
+    "country": "Perú",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-1600-el-horrible",
+    "title": "El horrible",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-15T16:00:00-05:00",
+    "end": "2026-11-15T17:00:00-05:00",
+    "discipline": "Títeres",
+    "company": "Títeres Santimbanquis",
+    "country": "Argentina",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-1700-titeres-sakados-del-tacho",
+    "title": "Títeres Sakados del Tacho",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-15T17:00:00-05:00",
+    "end": "2026-11-15T18:00:00-05:00",
+    "discipline": "Títeres",
+    "company": "Grupo de Teatro Sakados del Tacho",
+    "country": "Argentina",
+    "free": true
+  },
+  {
+    "id": "ricardo-15-1800-las-manuelas",
+    "title": "Las Manuelas",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-15T18:00:00-05:00",
+    "end": "2026-11-15T19:00:00-05:00",
+    "discipline": "Teatro Musical",
+    "company": "La Séptima Productora Cultural",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-16-1000-el-monstruo-que-no-soy",
+    "title": "El Monstruo que no Soy",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-16T10:00:00-05:00",
+    "end": "2026-11-16T11:00:00-05:00",
+    "discipline": "Teatro Musical",
+    "company": "Cucko Box",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-16-1100-vive-mujer-transito-amaguana",
+    "title": "Vive Mujer. Tránsito Amaguaña",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-16T11:00:00-05:00",
+    "end": "2026-11-16T12:00:00-05:00",
+    "discipline": "Danza",
+    "company": "Grupo CID y Cooperación Alemana GIZ"
+  },
+  {
+    "id": "ricardo-16-1500-inauguracion-de-la-feria-del-libro-de-loja",
+    "title": "Inauguración de la Feria del Libro de Loja",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-16T15:00:00-05:00",
+    "end": "2026-11-16T16:00:00-05:00",
+    "discipline": "Literatura",
+    "company": "Casa de la Cultura Ecuatoriana, Núcleo Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-16-1800-el-monstruo-que-no-soy",
+    "title": "El Monstruo que no Soy",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-16T18:00:00-05:00",
+    "end": "2026-11-16T19:00:00-05:00",
+    "discipline": "Teatro Musical",
+    "company": "Cucko Box",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-17-1100-paris-qui-dort-pelicula-concierto",
+    "title": "Paris qui dort (película concierto)",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-17T11:00:00-05:00",
+    "end": "2026-11-17T12:00:00-05:00",
+    "discipline": "Audiovisual",
+    "company": "La Compagnie Tangram",
+    "country": "Francia"
+  },
+  {
+    "id": "ricardo-17-1800-el-hazmereir",
+    "title": "El Hazmereir",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-17T18:00:00-05:00",
+    "end": "2026-11-17T19:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Ovejas Negras Humor y Sociedad",
+    "country": "Perú"
+  },
+  {
+    "id": "ricardo-17-1900-paris-qui-dort-pelicula-concierto",
+    "title": "Paris qui dort (película concierto)",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-17T19:00:00-05:00",
+    "end": "2026-11-17T20:00:00-05:00",
+    "discipline": "Audiovisual",
+    "company": "La Compagnie Tangram",
+    "country": "Francia"
+  },
+  {
+    "id": "ricardo-17-2000-ganadores-del-festival-nacional-de-la-cancion",
+    "title": "Ganadores del Festival Nacional de la Canción",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-17T20:00:00-05:00",
+    "end": "2026-11-17T21:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-17-2100-camilo-sesto",
+    "title": "Camilo Sesto",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-17T21:00:00-05:00",
+    "end": "2026-11-17T22:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-17-2230-don-medardo-sinfonico",
+    "title": "Don Medardo Sinfónico",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-17T22:30:00-05:00",
+    "end": "2026-11-17T23:30:00-05:00",
+    "discipline": "Música",
+    "company": "OSML",
+    "free": true
+  },
+  {
+    "id": "ricardo-18-1000-encuentros-literarios-y-conversatorios",
+    "title": "Encuentros Literarios y Conversatorios",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-18T10:00:00-05:00",
+    "end": "2026-11-18T11:00:00-05:00",
+    "discipline": "Literatura",
+    "company": "Casa de la Cultura Ecuatoriana, Núcleo Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-18-1100-campana-de-lectura-felix-paladines",
+    "title": "Campaña de Lectura Félix Paladines",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-18T11:00:00-05:00",
+    "end": "2026-11-18T12:00:00-05:00",
+    "discipline": "Literatura",
+    "company": "Casa de la Cultura Ecuatoriana, Núcleo Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-18-1500-obra-ganadora-del-premio-miguel-riofrio",
+    "title": "Obra Ganadora del Premio Miguel Riofrío",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-18T15:00:00-05:00",
+    "end": "2026-11-18T16:00:00-05:00",
+    "discipline": "Literatura",
+    "company": "Casa de la Cultura Ecuatoriana, Núcleo Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-18-1800-el-hazmereir",
+    "title": "El Hazmereir",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-18T18:00:00-05:00",
+    "end": "2026-11-18T19:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Ovejas Negras Humor y Sociedad",
+    "country": "Perú"
+  },
+  {
+    "id": "ricardo-18-2000-grotte",
+    "title": "Grotte",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-18T20:00:00-05:00",
+    "end": "2026-11-18T21:00:00-05:00",
+    "discipline": "Circo",
+    "company": "Sirio Rubio",
+    "country": "España"
+  },
+  {
+    "id": "ricardo-18-2000-grupo-folclorico-municipal-yupaychay",
+    "title": "Grupo Folclórico Municipal Yupaychay",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-18T20:00:00-05:00",
+    "end": "2026-11-18T21:00:00-05:00",
+    "discipline": "Música",
+    "company": "Municipio de Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-18-2130-latinoamerica-viva-el-eco-ancestral-del-futuro",
+    "title": "Latinoamérica Viva: El Eco Ancestral del Futuro",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-18T21:30:00-05:00",
+    "end": "2026-11-18T22:30:00-05:00",
+    "discipline": "Música",
+    "company": "Grupo Sangre Criolla",
+    "free": true
+  },
+  {
+    "id": "ricardo-18-2230-pueblo-nuevo",
+    "title": "Pueblo Nuevo",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-18T22:30:00-05:00",
+    "end": "2026-11-18T23:30:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-19-1000-encuentro-letraherido-y-concurso-de-poesia-hector-manuel-carrion",
+    "title": "Encuentro LetraHerido y Concurso de Poesía Héctor Manuel Carrión",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-19T10:00:00-05:00",
+    "end": "2026-11-19T11:00:00-05:00",
+    "discipline": "Literatura",
+    "company": "Casa de la Cultura Ecuatoriana, Núcleo Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-19-1400-haz-lo-tuyo-rock-latino-inclusivo",
+    "title": "Haz lo Tuyo: Rock Latino Inclusivo",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-19T14:00:00-05:00",
+    "end": "2026-11-19T15:00:00-05:00",
+    "discipline": "Música",
+    "company": "Festival de Artes Inclusivas",
+    "free": true
+  },
+  {
+    "id": "ricardo-19-1500-conversatorios-literarios-y-recital-poetico",
+    "title": "Conversatorios Literarios y Recital Poético",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-19T15:00:00-05:00",
+    "end": "2026-11-19T16:00:00-05:00",
+    "discipline": "Literatura",
+    "company": "Escena Continua",
+    "free": true
+  },
+  {
+    "id": "ricardo-19-1600-orquesta-tropical-son-especial",
+    "title": "Orquesta Tropical Son Especial",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-19T16:00:00-05:00",
+    "end": "2026-11-19T17:00:00-05:00",
+    "discipline": "Música",
+    "company": "Municipio de Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-19-1800-taki-onkoy",
+    "title": "Taki Onkoy",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-19T18:00:00-05:00",
+    "end": "2026-11-19T19:00:00-05:00",
+    "discipline": "Danza",
+    "company": "Muyacán Danza",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-19-2000-grotte",
+    "title": "Grotte",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-19T20:00:00-05:00",
+    "end": "2026-11-19T21:00:00-05:00",
+    "discipline": "Circo",
+    "company": "Sirio Rubio",
+    "country": "España"
+  },
+  {
+    "id": "ricardo-19-2030-the-bruno-mars-show",
+    "title": "The Bruno Mars Show",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-19T20:30:00-05:00",
+    "end": "2026-11-19T21:30:00-05:00",
+    "discipline": "Música",
+    "company": "Antonio Guerrero",
+    "free": true
+  },
+  {
+    "id": "ricardo-19-2230-esto-es-eso",
+    "title": "Esto es eso",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-19T22:30:00-05:00",
+    "end": "2026-11-19T23:30:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-20-1100-artes-sobre-ruedas",
+    "title": "Artes sobre Ruedas",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-20T11:00:00-05:00",
+    "end": "2026-11-20T12:00:00-05:00",
+    "discipline": "Recreativo",
+    "company": "Club de Bicicletas Clásicas Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-20-1600-huellas-silvestres",
+    "title": "Huellas Silvestres",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-20T16:00:00-05:00",
+    "end": "2026-11-20T17:00:00-05:00",
+    "discipline": "Artes Visuales",
+    "company": "Universidad Nacional de Loja",
+    "free": true
+  },
+  {
+    "id": "ricardo-20-1900-el-fruto-del-amor",
+    "title": "El Fruto del Amor",
+    "venueId": "casa-cultura-loja",
+    "start": "2026-11-20T19:00:00-05:00",
+    "end": "2026-11-20T20:00:00-05:00",
+    "discipline": "Títeres",
+    "company": "Títeres Rompecabezas",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-21-1100-comunidades-faunas",
+    "title": "Comunidades Faunas",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-21T11:00:00-05:00",
+    "end": "2026-11-21T12:00:00-05:00",
+    "discipline": "Danza",
+    "company": "Samuel Retortillo y Orquesta Sinfónica de Loja",
+    "country": "España - Ecuador",
+    "free": true
+  },
+  {
+    "id": "ricardo-21-1200-comunidades-faunas",
+    "title": "Comunidades Faunas",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-21T12:00:00-05:00",
+    "end": "2026-11-21T13:00:00-05:00",
+    "discipline": "Danza",
+    "company": "Samuel Retortillo y Orquesta Sinfónica de Loja",
+    "country": "España - Ecuador",
+    "free": true
+  },
+  {
+    "id": "ricardo-21-1400-fiavl-al-parque-musica-en-vivo",
+    "title": "FIAVL al Parque: música en vivo",
+    "venueId": "parque-jipiro",
+    "start": "2026-11-21T14:00:00-05:00",
+    "end": "2026-11-21T16:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-21-1800-la-escoba",
+    "title": "La Escoba",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-21T18:00:00-05:00",
+    "end": "2026-11-21T19:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Juana Estrella",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-21-2000-noche-de-cumbia-con-quinta-esencia",
+    "title": "Noche de Cumbia con Quinta Esencia",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-21T20:00:00-05:00",
+    "end": "2026-11-21T21:00:00-05:00",
+    "discipline": "Música",
+    "company": "Orquesta Quinta Esencia",
+    "free": true
+  },
+  {
+    "id": "ricardo-21-2130-del-zamora-al-caribe",
+    "title": "Del Zamora al Caribe",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-21T21:30:00-05:00",
+    "end": "2026-11-21T22:30:00-05:00",
+    "discipline": "Música",
+    "company": "Qúcombo",
+    "free": true
+  },
+  {
+    "id": "ricardo-21-2300-el-combo-de-las-estrellas",
+    "title": "El Combo de las Estrellas",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-21T23:00:00-05:00",
+    "end": "2026-11-22T00:00:00-05:00",
+    "discipline": "Música",
+    "free": true
+  },
+  {
+    "id": "ricardo-22-1000-cuatro-gritos-en-la-oscuridad",
+    "title": "Cuatro Gritos en la Oscuridad",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-22T10:00:00-05:00",
+    "end": "2026-11-22T11:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "U.E. Marieta de Veintimilla",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-22-1100-todo-por-amor",
+    "title": "Todo por Amor",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-22T11:00:00-05:00",
+    "end": "2026-11-22T12:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "U.E. Kunapak Awawta Yachay de El Oro",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-22-1500-nada-que-celebrar",
+    "title": "Nada que Celebrar",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-22T15:00:00-05:00",
+    "end": "2026-11-22T16:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "Liceo de Loja",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-22-1600-desamor",
+    "title": "Desamor",
+    "venueId": "teatro-bolivar",
+    "start": "2026-11-22T16:00:00-05:00",
+    "end": "2026-11-22T17:00:00-05:00",
+    "discipline": "Teatro",
+    "company": "U.E. Liceo Naval Jambelí",
+    "country": "Ecuador"
+  },
+  {
+    "id": "ricardo-22-1900-once-almas-una-ciudad-espectaculo-de-cierre",
+    "title": "Once Almas, Una Ciudad (espectáculo de cierre)",
+    "venueId": "plaza-independencia",
+    "start": "2026-11-22T19:00:00-05:00",
+    "end": "2026-11-22T20:30:00-05:00",
+    "discipline": "Música",
+    "company": "Municipio de Loja",
+    "free": true
+  }
+]
