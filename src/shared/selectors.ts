@@ -19,6 +19,15 @@ export const eventDays = (events: readonly FestivalEvent[]): string[] =>
 export const eventsByDay = (events: readonly FestivalEvent[], day: string): FestivalEvent[] =>
   sortEvents(events.filter((e) => ecuadorDay(e.start) === day))
 
+/** Disciplinas únicas, ordenadas alfabéticamente en español (DAT-05). */
+export const disciplines = (events: readonly FestivalEvent[]): string[] =>
+  [...new Set(events.map((e) => e.discipline))].sort((a, b) => a.localeCompare(b, 'es'))
+
+export const eventsByDiscipline = (
+  events: readonly FestivalEvent[],
+  discipline: string,
+): FestivalEvent[] => sortEvents(events.filter((e) => e.discipline === discipline))
+
 export const isHappeningNow = (event: FestivalEvent, now: Date): boolean =>
   now >= new Date(event.start) && now < new Date(event.end)
 
@@ -35,6 +44,15 @@ export const formatTime = (iso: string): string =>
     minute: '2-digit',
     hour12: false,
   }).format(new Date(iso))
+
+/** Etiqueta corta de un día (YYYY-MM-DD), p. ej. "jue 12". */
+export const formatShortDay = (day: string): string => {
+  const date = new Date(`${day}T12:00:00Z`)
+  const weekday = new Intl.DateTimeFormat('es-EC', { timeZone: 'UTC', weekday: 'short' })
+    .format(date)
+    .replace('.', '')
+  return `${weekday} ${date.getUTCDate()}`
+}
 
 export const formatDay = (day: string): string =>
   new Intl.DateTimeFormat('es-EC', {

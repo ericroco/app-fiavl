@@ -1,0 +1,11 @@
+# Dos lugares distintos no pueden llamarse igual (sin distinguir mayúsculas):
+# en el mapa y en el buscador serían indistinguibles. Suele ser un lugar duplicado con otro id.
+PREFIX fiavl: <https://fiavl.example/ns#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?lugarA ?lugarB ?nombre WHERE {
+  ?lugarA a fiavl:Venue ; rdfs:label ?nombre .
+  ?lugarB a fiavl:Venue ; rdfs:label ?otro .
+  FILTER (STR(?lugarA) < STR(?lugarB))
+  FILTER (LCASE(STR(?nombre)) = LCASE(STR(?otro)))
+}

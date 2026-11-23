@@ -1,8 +1,6 @@
 # 02 · Programa
 
-**Dueño:** @ricardofel · **Código:** `src/features/schedule/` · **Datos:** `src/data/events/ricardo.json` · **Estado:** por implementar
-
-> Esta spec es tuya, Ricardo: ajústala en una rama `spec/programa` antes de programar. Ya existe una `ScheduleView` mínima que lista eventos por día; hay que llevarla a lo de abajo.
+**Dueño:** @ricardofel · **Código:** `src/features/schedule/` · **Datos:** `src/data/events/ricardo.json` · **Estado:** implementada
 
 ## Requisitos
 

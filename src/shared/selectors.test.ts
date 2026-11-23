@@ -1,9 +1,12 @@
 import {
+  disciplines,
   ecuadorDay,
+  eventsByDiscipline,
   eventDays,
   eventsByDay,
   eventsByVenue,
   formatDay,
+  formatShortDay,
   formatTime,
   isHappeningNow,
   sortEvents,
@@ -48,6 +51,13 @@ describe('selectors', () => {
     expect(eventsByDay(all, '2026-11-26').map((e) => e.id)).toEqual(['b', 'a'])
   })
 
+  it('lists unique disciplines and filters by discipline (DAT-05)', () => {
+    const danza = { ...b, id: 'd', discipline: 'Danza' }
+    expect(disciplines([a, danza, c])).toEqual(['Danza', 'Teatro'])
+    expect(eventsByDiscipline([a, danza, c], 'Teatro').map((e) => e.id)).toEqual(['a', 'c'])
+    expect(eventsByDiscipline(all, 'Circo')).toEqual([])
+  })
+
   it('detects an event happening now (end exclusive)', () => {
     expect(isHappeningNow(a, new Date('2026-11-26T19:30:00-05:00'))).toBe(true)
     expect(isHappeningNow(a, new Date('2026-11-26T20:00:00-05:00'))).toBe(false)
@@ -67,6 +77,10 @@ describe('selectors', () => {
 
   it('formats times in Ecuador local time', () => {
     expect(formatTime('2026-11-26T19:05:00-05:00')).toBe('19:05')
+  })
+
+  it('formats a short day label', () => {
+    expect(formatShortDay('2026-11-12')).toBe('jue 12')
   })
 
   it('formats a day in Spanish', () => {

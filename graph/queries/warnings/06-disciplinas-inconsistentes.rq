@@ -1,0 +1,10 @@
+# Disciplinas escritas de forma distinta que solo difieren en mayúsculas ("Teatro" vs "teatro").
+# El filtro del programa las mostraría como dos opciones diferentes.
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT DISTINCT ?disciplinaA ?disciplinaB WHERE {
+  ?a a fiavl:Event ; fiavl:discipline ?disciplinaA .
+  ?b a fiavl:Event ; fiavl:discipline ?disciplinaB .
+  FILTER (STR(?disciplinaA) < STR(?disciplinaB))
+  FILTER (LCASE(STR(?disciplinaA)) = LCASE(STR(?disciplinaB)))
+}

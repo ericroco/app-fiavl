@@ -24,7 +24,7 @@ describe('App', () => {
     render(<App />)
     goTo('#/schedule')
     expect(screen.getByRole('link', { name: 'Programa' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByText(/Ejemplo\] Función inaugural/)).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Programa' })).toBeInTheDocument()
   })
 
   it('navigates to the venue list and to a venue detail', () => {

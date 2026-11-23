@@ -38,5 +38,61 @@
     "description": "Parque familiar con laguna y amplias zonas verdes, pensado para circo, títeres y funciones al aire libre.",
     "lat": -3.97164,
     "lng": -79.2039884
+  },
+  {
+    "id": "parque-central",
+    "name": "Parque Central de Loja",
+    "address": "Calles Bolívar y Bernardo Valdivieso, frente a la Catedral, centro de Loja",
+    "description": "Corazón del centro histórico, frente a la Catedral y al Municipio; escenario principal de danza, circo y espectáculos al aire libre del festival.",
+    "lat": -3.9966894,
+    "lng": -79.2017069
+  },
+  {
+    "id": "plaza-santo-domingo",
+    "name": "Plaza de Santo Domingo",
+    "address": "Calles Bolívar y Rocafuerte, barrio Santo Domingo, centro histórico de Loja",
+    "description": "Plaza colonial frente a la iglesia de Santo Domingo; acoge conciertos, títeres, clown y teatro de calle.",
+    "lat": -3.9982879,
+    "lng": -79.2016358
+  },
+  {
+    "id": "plaza-de-la-cultura",
+    "name": "Plaza de la Cultura",
+    "address": "Calle Rocafuerte y Bernardo Valdivieso, centro histórico de Loja",
+    "description": "Espacio abierto del centro histórico para exposiciones, coros, danza y el Circo a la Gorra nocturno.",
+    "lat": -3.9982417,
+    "lng": -79.2002445
+  },
+  {
+    "id": "plazoleta-1ro-de-mayo",
+    "name": "Plazoleta 1ro de Mayo",
+    "address": "Centro histórico de Loja, entre Santo Domingo y San Sebastián",
+    "description": "Pequeña plaza dedicada a la literatura: lecturas, recitales, conversatorios y presentaciones de libros.",
+    "lat": -4.0003861,
+    "lng": -79.2007385
+  },
+  {
+    "id": "centro-cultural-alfredo-mora-reyes",
+    "name": "Centro Cultural Alfredo Mora Reyes",
+    "address": "Calle Bernardo Valdivieso, junto a la Plaza de San Sebastián, Loja",
+    "description": "Sala municipal para teatro y danza contemporánea de compañías nacionales e internacionales.",
+    "lat": -4.0018118,
+    "lng": -79.2012539
+  },
+  {
+    "id": "teatro-benjamin-carrion",
+    "name": "Teatro Nacional Benjamín Carrión Mora",
+    "address": "Av. Salvador Bustamante Celi, norte de Loja",
+    "description": "El teatro de mayor aforo de Loja: inauguración, clausura y las grandes producciones de teatro, danza, ópera y circo.",
+    "lat": -3.9716688,
+    "lng": -79.2013456
+  },
+  {
+    "id": "casona-cultural",
+    "name": "Teatrino de la Casona Cultural",
+    "address": "Calles Bernardo Valdivieso y Rocafuerte, centro histórico de Loja",
+    "description": "Sala íntima para microteatro, comedia y obras de pequeño formato.",
+    "lat": -3.9984,
+    "lng": -79.2011
   }
 ]

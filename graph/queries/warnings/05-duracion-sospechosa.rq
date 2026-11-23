@@ -1,0 +1,15 @@
+# Eventos que duran más de 6 horas: suele ser un error de captura (fecha u hora de fin equivocada).
+# Es un aviso porque ferias y exposiciones pueden durar todo el día.
+# La duración se calcula en minutos con DAY/HOURS/MINUTES (todas las fechas usan -05:00 y caen
+# en el mismo mes), lo que funciona en cualquier motor SPARQL 1.1.
+PREFIX fiavl: <https://fiavl.example/ns#>
+
+SELECT ?evento ?inicio ?fin ?minutos WHERE {
+  ?evento a fiavl:Event ; fiavl:start ?inicio ; fiavl:end ?fin .
+  BIND (
+    (DAY(?fin) - DAY(?inicio)) * 1440 +
+    (HOURS(?fin) - HOURS(?inicio)) * 60 +
+    (MINUTES(?fin) - MINUTES(?inicio)) AS ?minutos
+  )
+  FILTER (MONTH(?fin) != MONTH(?inicio) || ?minutos > 360)
+}
