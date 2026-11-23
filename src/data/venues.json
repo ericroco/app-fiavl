@@ -16,14 +16,6 @@
     "lng": -79.2012776
   },
   {
-    "id": "puerta-ciudad",
-    "name": "Puerta de la Ciudad",
-    "address": "Av. Gran Colombia y Av. Universitaria, junto al puente Bolívar, Loja",
-    "description": "Edificio emblemático con forma de castillo que marca la entrada al centro de Loja; alberga galerías y un mirador.",
-    "lat": -3.9895469,
-    "lng": -79.2041424
-  },
-  {
     "id": "casa-cultura-loja",
     "name": "Casa de la Cultura Ecuatoriana, Núcleo de Loja",
     "address": "Calle Colón y Bernardo Valdivieso, barrio Central, Loja",
